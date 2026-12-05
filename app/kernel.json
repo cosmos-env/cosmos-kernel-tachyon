@@ -1,0 +1,16 @@
+{
+  "kernel": "tachyon",
+  "label": "Linux-Tachyon",
+  "upstream": "",
+  "upstream_note": "Clear Linux successor community builds; no single canonical upstream repository found at packaging time.",
+  "scheduler": "EEVDF (Clear Linux lineage tuning)",
+  "preempt": "voluntary desktop",
+  "tick": "Clear Linux-tuned",
+  "tcp": "BBR (mainline)",
+  "features": [
+    "Clear Linux patch lineage",
+    "aggressive compiler flags",
+    "throughput and security focus"
+  ],
+  "description": "Linux-Tachyon: successor to Clear Linux's kernel work, adopting its patches and aggressive build flags."
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Linux-Tachyon — Cosmos kernel package</title>
+<style>
+  body { margin:0; min-height:100vh; background:#000; color:#c6c6c6;
+    font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  main { max-width:64ch; margin:0 auto; padding:32px 24px; }
+  h1 { font-size:16px; color:#fff; font-weight:400; }
+  pre, code { color:#e8edf5; }
+  p, li, dt { color:#8a8a8a; }
+  dt { float:left; clear:left; width:12ch; }
+  dd { margin:0 0 4px 12ch; color:#c6c6c6; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Linux-Tachyon 1.0.0</h1>
+  <p>Linux-Tachyon: successor to Clear Linux's kernel work, adopting its patches and aggressive build flags.</p>
+  <pre><code>atlas install tachyon
+sys kernel set tachyon</code></pre>
+  <dl>
+    <dt>scheduler</dt><dd>EEVDF (Clear Linux lineage tuning)</dd>
+    <dt>preempt</dt><dd>voluntary desktop</dd>
+    <dt>tick</dt><dd>Clear Linux-tuned</dd>
+    <dt>tcp</dt><dd>BBR (mainline)</dd>
+  </dl>
+  <p>Features:</p>
+  <ul>
+    <li>Clear Linux patch lineage</li>
+    <li>aggressive compiler flags</li>
+    <li>throughput and security focus</li>
+  </ul>
+  <p>Running kernel stays the Rust cosmos-kernel crate; this package records
+  the variant profile shown by <code>fastfetch</code> and the boot log.
+  Config fragment: <code>.config/kernel/tachyon.config</code>.</p>
+</main>
+</body>
+</html>

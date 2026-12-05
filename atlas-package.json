@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "com.cosmos.kernel.tachyon",
+  "name": "Linux-Tachyon",
+  "version": "1.0.0",
+  "kind": "tool",
+  "appDir": "app",
+  "summary": "Linux-Tachyon: successor to Clear Linux's kernel work, adopting its patches and aggressive build flags.",
+  "description": "Linux-Tachyon: successor to Clear Linux's kernel work, adopting its patches and aggressive build flags.",
+  "author": "Cosmos Project",
+  "license": "MIT",
+  "tags": [
+    "kernel",
+    "cli",
+    "tui"
+  ],
+  "entry": "index.html",
+  "provides": [
+    "tachyon"
+  ]
+}
